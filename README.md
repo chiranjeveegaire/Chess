@@ -17,10 +17,10 @@ Ultra-lightweight, **100% offline** Android chess app built with pure native And
 
 ## Download (Debug-Signed APK)
 
-- **File:** `cg-chess-signed.apk` (attached under GitHub Releases)
+- **Download:** [cg-chess-signed.apk](./cg-chess-signed.apk) (in the repository root)
 - **Size:** `99,659 bytes` (`97.3 KB`)
 - **SHA-256:** `6c74277fe76cddd203b99020f097643b630cc7ac2be41475603ee587af6df50c`
-- **Signature:** APK Signature Scheme v3 (`debug.keystore` — uninstall before installing a future release-signed build)
+- **Signature:** APK Signature Scheme v3 (`debug.keystore` — debug-signed; uninstall before installing a future release-signed build)
 
 ## Build & Run from Source
 
@@ -72,5 +72,4 @@ app/src/main/java/com/example/
 
 ## Notes for Contributors
 
-- Keep APKs, AABs, build outputs, `.env`, `local.properties`, and all keystores (`*.jks`, `*.keystore`, `debug.keystore.base64`) out of version control — they are already excluded in `.gitignore`.
-- Attach compiled APKs under **GitHub Releases** rather than committing them to git history.
+- Keep secrets, keystores (`debug.keystore`, `debug.keystore.base64`, `*.jks`, `*.keystore`), `.env`, `local.properties`, and other build outputs out of version control — they remain excluded in `.gitignore`. Only `/cg-chess-signed.apk` is allowlisted for direct download from the repository root.

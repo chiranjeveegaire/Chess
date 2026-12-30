@@ -30,6 +30,7 @@ debug.keystore.base64
 *.keystore
 *.keystore.base64
 
-# Built binaries (upload via GitHub Releases instead of git history)
+# Built binaries (allow only root cg-chess-signed.apk)
 *.apk
+!/cg-chess-signed.apk
 *.aab

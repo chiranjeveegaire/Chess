@@ -10,10 +10,26 @@
 /.idea/assetWizardSettings.xml
 .DS_Store
 /build
+app/build/
+.build-outputs/
 /captures
 .externalNativeBuild
 .cxx
 local.properties
-.env
-debug.keystore
 .android-preview/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Keystores & signing credentials
+debug.keystore
+debug.keystore.base64
+*.jks
+*.keystore
+*.keystore.base64
+
+# Built binaries (upload via GitHub Releases instead of git history)
+*.apk
+*.aab

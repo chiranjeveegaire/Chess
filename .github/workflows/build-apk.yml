@@ -55,5 +55,6 @@ jobs:
             echo "No changes to APK"
           else
             git commit -m "Update cg-chess-signed.apk [skip ci]"
-            git push
+            git pull --rebase origin main
+            git push origin main
           fi

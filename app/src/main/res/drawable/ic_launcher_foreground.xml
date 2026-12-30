@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal monochrome King silhouette centered inside 66dp safe zone -->
+    <group
+        android:scaleX="0.62"
+        android:scaleY="0.62"
+        android:translateX="23"
+        android:translateY="22">
+        <!-- Cross finial -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M46.5,8h7v16h-7zM40,12.5h20v6h-20z" />
+        <!-- King crown body -->
+        <path
+            android:fillColor="#FFEDEDED"
+            android:pathData="M21,88 L79,88 Q80,76 71,72 L74,58 C86,46 84,28 67,27 C59,26 54,30 50,33 C46,30 41,26 33,27 C16,28 14,46 26,58 L29,72 Q20,76 21,88 Z" />
+        <!-- Subtle graphite sash cutouts -->
+        <path
+            android:fillColor="#FF1A1A1A"
+            android:pathData="M31,59h38v4h-38zM28,70h44v3.5h-44zM24,81h52v3.5h-52z" />
+    </group>
+</vector>

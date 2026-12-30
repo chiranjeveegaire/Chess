@@ -1,0 +1,6 @@
+{
+  "name": "chess",
+  "description": "CG Chess — ultra-lightweight 100% offline Android chess with two-player mode and alpha-beta computer opponent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

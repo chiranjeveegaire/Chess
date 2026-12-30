@@ -42,12 +42,16 @@ jobs:
             -validity 10000 \
             -dname "CN=Android Debug,O=Android,C=US"
 
-      - name: Build Debug APK
-        run: ./gradlew assembleDebug
+      - name: Build Shrunk Release APK
+        run: ./gradlew assembleRelease
 
-      - name: Copy APK to repo root
+      - name: Copy and verify APK size
         run: |
-          cp app/build/outputs/apk/debug/app-debug.apk cg-chess-signed.apk
+          if [ -f app/build/outputs/apk/release/app-release.apk ]; then
+            cp app/build/outputs/apk/release/app-release.apk cg-chess-signed.apk
+          else
+            cp app/build/outputs/apk/release/app-release-unsigned.apk cg-chess-signed.apk
+          fi
           ls -lh cg-chess-signed.apk
           sha256sum cg-chess-signed.apk
 
